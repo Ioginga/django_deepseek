@@ -1,0 +1,25 @@
+h2{
+    font-size: 25px;
+    font-family: Arial;
+    margin: auto;
+}
+p{
+    font-family: "Candara Light";
+    color: #0a2020;
+    border: #242467;
+    background-color: blue;
+
+
+}
+a{
+    font-size: 15px;
+    font-family: Arial;
+    margin: auto;
+
+}
+i{
+    padding-right: 15px;
+}
+body{
+    background-color: #73738e;
+}
